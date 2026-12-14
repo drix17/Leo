@@ -1,0 +1,7 @@
+name = "leo-farewell-guestbook"
+main = "worker.mjs"
+compatibility_date = "2026-12-14"
+
+[vars]
+GITHUB_REPOSITORY = "OWNER/REPOSITORY"
+ALLOWED_ORIGIN = "https://OWNER.github.io"
