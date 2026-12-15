@@ -3,5 +3,5 @@ main = "worker.mjs"
 compatibility_date = "2026-12-14"
 
 [vars]
-GITHUB_REPOSITORY = "OWNER/REPOSITORY"
-ALLOWED_ORIGIN = "https://OWNER.github.io"
+GITHUB_REPOSITORY = "drix17/Leo"
+ALLOWED_ORIGIN = "https://drix17.github.io"
